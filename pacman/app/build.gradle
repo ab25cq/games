@@ -1,0 +1,30 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.ab25cq.pacmaze'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'com.ab25cq.pacmaze'
+        minSdk 36
+        targetSdk 36
+        versionCode 1
+        versionName '1.0'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    signingConfigs {
+        release {
+            storeFile rootProject.file(System.getenv('PACMAZE_KEYSTORE') ?: '../../my-release-key.jks')
+            keyAlias System.getenv('PACMAZE_KEY_ALIAS') ?: 'my-key-alias'
+            storePassword System.getenv('PACMAZE_STORE_PASSWORD')
+            keyPassword System.getenv('PACMAZE_KEY_PASSWORD') ?: System.getenv('PACMAZE_STORE_PASSWORD')
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+}

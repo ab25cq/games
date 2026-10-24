@@ -1,0 +1,260 @@
+[
+  {
+    "group": "com.android.tools.build",
+    "name": "builder-model",
+    "version": "8.10.1",
+    "file": "builder-model-8.10.1.jar"
+  },
+  {
+    "group": "com.android.tools",
+    "name": "annotations",
+    "version": "31.10.1",
+    "file": "annotations-31.10.1.jar"
+  },
+  {
+    "group": "org.jetbrains.kotlin",
+    "name": "kotlin-stdlib-jdk8",
+    "version": "2.1.0",
+    "file": "kotlin-stdlib-jdk8-2.1.0.jar"
+  },
+  {
+    "group": "com.android.tools",
+    "name": "common",
+    "version": "31.10.1",
+    "file": "common-31.10.1.jar"
+  },
+  {
+    "group": "com.google.guava",
+    "name": "guava",
+    "version": "33.3.1-jre",
+    "file": "guava-33.3.1-jre.jar"
+  },
+  {
+    "group": "com.google.guava",
+    "name": "failureaccess",
+    "version": "1.0.2",
+    "file": "failureaccess-1.0.2.jar"
+  },
+  {
+    "group": "com.google.guava",
+    "name": "listenablefuture",
+    "version": "9999.0-empty-to-avoid-conflict-with-guava",
+    "file": "listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar"
+  },
+  {
+    "group": "net.java.dev.jna",
+    "name": "jna-platform",
+    "version": "5.6.0",
+    "file": "jna-platform-5.6.0.jar"
+  },
+  {
+    "group": "net.java.dev.jna",
+    "name": "jna",
+    "version": "5.6.0",
+    "file": "jna-5.6.0.jar"
+  },
+  {
+    "group": "com.android.tools",
+    "name": "repository",
+    "version": "31.10.1",
+    "file": "repository-31.10.1.jar"
+  },
+  {
+    "group": "com.android.tools.analytics-library",
+    "name": "shared",
+    "version": "31.10.1",
+    "file": "shared-31.10.1.jar"
+  },
+  {
+    "group": "com.android.tools.analytics-library",
+    "name": "protos",
+    "version": "31.10.1",
+    "file": "protos-31.10.1.jar"
+  },
+  {
+    "group": "com.google.protobuf",
+    "name": "protobuf-java",
+    "version": "3.25.5",
+    "file": "protobuf-java-3.25.5.jar"
+  },
+  {
+    "group": "com.google.code.gson",
+    "name": "gson",
+    "version": "2.11.0",
+    "file": "gson-2.11.0.jar"
+  },
+  {
+    "group": "com.google.jimfs",
+    "name": "jimfs",
+    "version": "1.1",
+    "file": "jimfs-1.1.jar"
+  },
+  {
+    "group": "com.sun.activation",
+    "name": "javax.activation",
+    "version": "1.2.0",
+    "file": "javax.activation-1.2.0.jar"
+  },
+  {
+    "group": "org.apache.commons",
+    "name": "commons-compress",
+    "version": "1.21",
+    "file": "commons-compress-1.21.jar"
+  },
+  {
+    "group": "org.glassfish.jaxb",
+    "name": "jaxb-runtime",
+    "version": "2.3.2",
+    "file": "jaxb-runtime-2.3.2.jar"
+  },
+  {
+    "group": "com.android.tools",
+    "name": "sdk-common",
+    "version": "31.10.1",
+    "file": "sdk-common-31.10.1.jar"
+  },
+  {
+    "group": "com.android.tools.build",
+    "name": "aapt2-proto",
+    "version": "8.10.1-12782657",
+    "file": "aapt2-proto-8.10.1-12782657.jar"
+  },
+  {
+    "group": "com.android.tools.ddms",
+    "name": "ddmlib",
+    "version": "31.10.1",
+    "file": "ddmlib-31.10.1.jar"
+  },
+  {
+    "group": "net.sf.kxml",
+    "name": "kxml2",
+    "version": "2.3.0",
+    "file": "kxml2-2.3.0.jar"
+  },
+  {
+    "group": "org.jetbrains",
+    "name": "annotations",
+    "version": "23.0.0",
+    "file": "annotations-23.0.0.jar"
+  },
+  {
+    "group": "com.android.tools.layoutlib",
+    "name": "layoutlib-api",
+    "version": "31.10.1",
+    "file": "layoutlib-api-31.10.1.jar"
+  },
+  {
+    "group": "com.android.tools",
+    "name": "sdklib",
+    "version": "31.10.1",
+    "file": "sdklib-31.10.1.jar"
+  },
+  {
+    "group": "com.android.tools",
+    "name": "dvlib",
+    "version": "31.10.1",
+    "file": "dvlib-31.10.1.jar"
+  },
+  {
+    "group": "org.apache.httpcomponents",
+    "name": "httpcore",
+    "version": "4.4.16",
+    "file": "httpcore-4.4.16.jar"
+  },
+  {
+    "group": "org.apache.httpcomponents",
+    "name": "httpmime",
+    "version": "4.5.6",
+    "file": "httpmime-4.5.6.jar"
+  },
+  {
+    "group": "javax.inject",
+    "name": "javax.inject",
+    "version": "1",
+    "file": "javax.inject-1.jar"
+  },
+  {
+    "group": "org.bouncycastle",
+    "name": "bcpkix-jdk18on",
+    "version": "1.79",
+    "file": "bcpkix-jdk18on-1.79.jar"
+  },
+  {
+    "group": "org.bouncycastle",
+    "name": "bcprov-jdk18on",
+    "version": "1.79",
+    "file": "bcprov-jdk18on-1.79.jar"
+  },
+  {
+    "group": "org.jetbrains.kotlin",
+    "name": "kotlin-reflect",
+    "version": "2.1.0",
+    "file": "kotlin-reflect-2.1.0.jar"
+  },
+  {
+    "group": "com.android.tools.build",
+    "name": "manifest-merger",
+    "version": "31.10.1",
+    "file": "manifest-merger-31.10.1.jar"
+  },
+  {
+    "group": "commons-io",
+    "name": "commons-io",
+    "version": "2.16.1",
+    "file": "commons-io-2.16.1.jar"
+  },
+  {
+    "group": "org.ow2.asm",
+    "name": "asm",
+    "version": "9.7.1",
+    "file": "asm-9.7.1.jar"
+  },
+  {
+    "group": "org.ow2.asm",
+    "name": "asm-commons",
+    "version": "9.7.1",
+    "file": "asm-commons-9.7.1.jar"
+  },
+  {
+    "group": "org.ow2.asm",
+    "name": "asm-tree",
+    "version": "9.7.1",
+    "file": "asm-tree-9.7.1.jar"
+  },
+  {
+    "group": "com.android.tools",
+    "name": "play-sdk-proto",
+    "version": "31.10.1",
+    "file": "play-sdk-proto-31.10.1.jar"
+  },
+  {
+    "group": "org.ow2.asm",
+    "name": "asm-analysis",
+    "version": "9.7.1",
+    "file": "asm-analysis-9.7.1.jar"
+  },
+  {
+    "group": "com.android.tools.analytics-library",
+    "name": "tracker",
+    "version": "31.10.1",
+    "file": "tracker-31.10.1.jar"
+  },
+  {
+    "group": "org.jetbrains.kotlin",
+    "name": "kotlin-stdlib",
+    "version": "2.1.0",
+    "file": "kotlin-stdlib-2.1.0.jar"
+  },
+  {
+    "group": "org.jetbrains",
+    "name": "annotations",
+    "version": "13.0",
+    "file": "annotations-13.0.jar"
+  },
+  {
+    "group": "org.jetbrains.kotlin",
+    "name": "kotlin-stdlib-jdk7",
+    "version": "2.1.0",
+    "file": "kotlin-stdlib-jdk7-2.1.0.jar"
+  }
+]

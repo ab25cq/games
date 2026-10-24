@@ -1,0 +1,38 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.ab25cq.games'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'com.ab25cq.games'
+        minSdk 36
+        targetSdk 36
+        versionCode 9
+        versionName '1.8'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    signingConfigs {
+        release {
+            storeFile rootProject.file(System.getenv('GAMES_KEYSTORE') ?: '../my-release-key.jks')
+            keyAlias System.getenv('GAMES_KEY_ALIAS') ?: 'my-key-alias'
+            storePassword System.getenv('GAMES_STORE_PASSWORD')
+            keyPassword System.getenv('GAMES_KEY_PASSWORD') ?: System.getenv('GAMES_STORE_PASSWORD')
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+}
+
+dependencies {
+    implementation 'com.android.billingclient:billing:9.1.0'
+    constraints {
+        def locked = new groovy.json.JsonSlurper().parse(rootProject.file('tools/billing-dependencies.json'))
+        locked.each { dep -> implementation("${dep.group}:${dep.name}:${dep.version}") }
+    }
+}
